@@ -7,7 +7,7 @@
         "price":9999.99,
         "stock":50,
         "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
-        "image":"../images/laptop.png"
+        "image":"..images/laptop.png"
     },
 
     {
@@ -18,7 +18,7 @@
         "price":9999.99,
         "stock":50,
         "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
-        "image":"../public/images/iphone.png"
+        "image":"../images/iphone.png"
     },
 
     {
@@ -29,7 +29,7 @@
         "price":9999.99,
         "stock":50,
         "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
-        "image":"../public/images/watch.png"
+        "image":"../images/watch.png"
     },
 
     {
@@ -40,7 +40,7 @@
         "price":9999.99,
         "stock":50,
         "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
-        "image":"../public/images/tv.png"
+        "image":"../images/tv.png"
     },
 
     {
