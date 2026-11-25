@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "category": "Computer",
+        "brand":"xyz",
+        "price":9999.99,
+        "stock":50,
+        "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
+        "image":"../images/laptop.png"
+    },
+
+    {
+        "id": 2,
+        "name": "SmartPhone",
+        "category": "Computer",
+        "brand":"xyz",
+        "price":9999.99,
+        "stock":50,
+        "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
+        "image":"../public/images/iphone.png"
+    },
+
+    {
+        "id": 3,
+        "name": "Laptop",
+        "category": "Computer",
+        "brand":"xyz",
+        "price":9999.99,
+        "stock":50,
+        "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
+        "image":"../public/images/watch.png"
+    },
+
+    {
+        "id": 4,
+        "name": "Laptop",
+        "category": "Computer",
+        "brand":"xyz",
+        "price":9999.99,
+        "stock":50,
+        "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
+        "image":"../public/images/tv.png"
+    },
+
+    {
+        "id": 5,
+        "name": "Laptop",
+        "category": "Computer",
+        "brand":"xyz",
+        "price":9999.99,
+        "stock":50,
+        "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
+        "image":"../images/laptop.png"
+    },
+
+    {
+        "id": 6,
+        "name": "Laptop",
+        "category": "Computer",
+        "brand":"xyz",
+        "price":9999.99,
+        "stock":50,
+        "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
+        "image":"../images/laptop.png"
+    }
+]
