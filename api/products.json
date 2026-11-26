@@ -15,7 +15,7 @@
         "name": "SmartPhone",
         "category": "Mobile",
         "brand":"xyz",
-        "price":9999.99,
+        "price":7999.99,
         "stock":50,
         "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Obcaecati saepe adipisci deleniti maxime, soluta ullam amet, sint consectetur quisquam ipsum.",
         "image":"../images/iphone.png"
