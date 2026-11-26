@@ -22,12 +22,6 @@ export const showProducts = (products) => {
          productClone.querySelector(".productActualPrice").textContent = `PKR${price * 3}`;
          productClone.querySelector(".productStock").textContent = stock;
 
-         
-
-
-
-
-          
          productContainer.append(productClone);
     });
 };
