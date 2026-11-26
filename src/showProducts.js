@@ -1,3 +1,4 @@
+import { addToCard } from "./addToCard";
 import { homeQuantityToggle } from "./homeQuantityToggle";
 
  const productContainer = document.querySelector("#productContainer");
@@ -26,7 +27,13 @@ export const showProducts = (products) => {
          productClone.querySelector(".productActualPrice").textContent = `PKR${price * 2}`;
          productClone.querySelector(".productStock").textContent = stock;
 
+         // Function for quantity increment and decrement  
          productClone.querySelector(".stockElement").addEventListener('click', (event) => { homeQuantityToggle(event, id, stock);
+            
+         });
+
+         // Function for addToCart 
+         productClone.querySelector(".add-to-cart-button").addEventListener('click', (event) => { addToCard(event, id, stock);
             
          });
 
